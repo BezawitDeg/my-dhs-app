@@ -1,0 +1,5 @@
+treamlit
+pandas
+joblib
+catboost
+numpy
